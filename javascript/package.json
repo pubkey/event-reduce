@@ -111,7 +111,7 @@
     "@types/deep-equal": "1.0.4",
     "@types/mocha": "10.0.10",
     "@types/node": "26.6.12",
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "acorn-walk": "8.3.5",
     "array-shuffle": "4.1.0",
     "assert": "2.1.0",
