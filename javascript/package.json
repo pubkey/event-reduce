@@ -120,7 +120,7 @@
     "clone": "2.1.2",
     "deep-equal": "2.2.3",
     "eslint": "10.16.0",
-    "mingo": "7.2.7",
+    "mingo": "7.2.8",
     "mocha": "12.0.3",
     "npm-run-all2": "9.1.0",
     "pouchdb-selector-core": "9.0.0",
@@ -137,7 +137,7 @@
   "peerDependencies": {
     "async-test-util": "2.5.0",
     "deep-equal": "2.2.3",
-    "mingo": "7.2.7"
+    "mingo": "7.2.8"
   },
   "peerDependenciesMeta": {
     "async-test-util": {
