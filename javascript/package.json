@@ -126,7 +126,7 @@
     "pouchdb-selector-core": "9.0.0",
     "read-last-lines": "1.10.0",
     "rimraf": "6.1.7",
-    "tsx": "4.23.15",
+    "tsx": "4.23.18",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0"
   },
