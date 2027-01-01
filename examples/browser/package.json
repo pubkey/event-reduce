@@ -36,7 +36,7 @@
         "rxjs": "7.8.2",
         "stream": "0.0.3",
         "webpack": "5.114.5",
-        "webpack-cli": "7.3.4"
+        "webpack-cli": "8.0.0"
     },
     "devDependencies": {
         "@stylistic/eslint-plugin": "6.1.2",
